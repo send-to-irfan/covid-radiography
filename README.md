@@ -19,8 +19,21 @@ Many notebooks quote accuracy only. Report macro-F1 and balanced accuracy and us
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=0.9948, accuracy=0.9537, macro_f1=0.9599, balanced_accuracy=0.9554 |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=0.9942, accuracy=0.9622, macro_f1=0.9681, balanced_accuracy=0.9663 |
+
+![confusion.png](results/04_covid_radiography/confusion.png)
+![roc.png](results/04_covid_radiography/roc.png)
+![curves.png](results/04_covid_radiography/curves.png)
+![gradcam.png](results/04_covid_radiography/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 3,175 images, single run. Accuracy 96.22% vs 95.37%, macro-F1 0.9681 vs 0.9599, balanced accuracy 0.9663 vs 0.9554; AUC is marginally lower (0.9942 vs 0.9948). A modest gain on the imbalanced classes, not tested for statistical significance.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).

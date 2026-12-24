@@ -1,0 +1,145 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 0.7654469215961678,
+        "val_score": 0.7800965188962841
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.24353427096833044,
+        "val_score": 0.8923816638892522
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.17096945709236439,
+        "val_score": 0.8998987654768815
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.13934108904129683,
+        "val_score": 0.9480766097024471
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.11767877747510021,
+        "val_score": 0.9412297356163646
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.09652285960184431,
+        "val_score": 0.9593442695459116
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.07514633296296827,
+        "val_score": 0.9631927436524579
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.058464753664720565,
+        "val_score": 0.9675459564231954
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.048958046314822784,
+        "val_score": 0.9653840212485615
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.04385714031770264,
+        "val_score": 0.9673729106544482
+      }
+    ]
+  ],
+  "name": "04_covid_radiography_baseline",
+  "task": "classification",
+  "classes": [
+    "COVID",
+    "Lung_Opacity",
+    "Normal",
+    "Viral Pneumonia"
+  ],
+  "model": "resnet50.a1_in1k",
+  "img_size": 320,
+  "folds": 1,
+  "val_best": [
+    0.9675459564231954
+  ],
+  "n_train_val": 17990,
+  "n_test": 3175,
+  "test": {
+    "accuracy": 0.9537007874015748,
+    "balanced_accuracy": 0.9553674089101523,
+    "macro_f1": 0.9598712901731203,
+    "kappa": 0.9290212328748374,
+    "n": 3175,
+    "auc": 0.9947666145507138,
+    "confusion_matrix": [
+      [
+        536,
+        1,
+        4,
+        1
+      ],
+      [
+        2,
+        831,
+        69,
+        0
+      ],
+      [
+        2,
+        56,
+        1469,
+        2
+      ],
+      [
+        1,
+        0,
+        9,
+        192
+      ]
+    ],
+    "report": {
+      "COVID": {
+        "precision": 0.9907578558225508,
+        "recall": 0.988929889298893,
+        "f1-score": 0.989843028624192,
+        "support": 542.0
+      },
+      "Lung_Opacity": {
+        "precision": 0.9358108108108109,
+        "recall": 0.9212860310421286,
+        "f1-score": 0.9284916201117318,
+        "support": 902.0
+      },
+      "Normal": {
+        "precision": 0.9471308833010961,
+        "recall": 0.960758665794637,
+        "f1-score": 0.9538961038961039,
+        "support": 1529.0
+      },
+      "Viral Pneumonia": {
+        "precision": 0.9846153846153847,
+        "recall": 0.9504950495049505,
+        "f1-score": 0.9672544080604534,
+        "support": 202.0
+      },
+      "accuracy": 0.9537007874015748,
+      "macro avg": {
+        "precision": 0.9645787336374606,
+        "recall": 0.9553674089101523,
+        "f1-score": 0.9598712901731203,
+        "support": 3175.0
+      },
+      "weighted avg": {
+        "precision": 0.9537472558950733,
+        "recall": 0.9537007874015748,
+        "f1-score": 0.953665164138724,
+        "support": 3175.0
+      }
+    }
+  }
+}
