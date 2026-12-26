@@ -1,6 +1,6 @@
 # COVID-19 Radiography (4-class chest X-ray)
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-covid-radiography/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/covid-radiography/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** Chest X-ray
 **Dataset:** [tawsifurrahman/covid19-radiography-database](https://www.kaggle.com/datasets/tawsifurrahman/covid19-radiography-database)
